@@ -21,6 +21,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
   - [Container](#container)
   - [Container Registry](#container-registry)
   - [Container Orchestration](#container-orchestration)
+  - [Release Tracking](#release-tracking)
 - [Continuous Monitoring](#continuous-monitoring)
 - [Incident Management / Incident Response / IT Alerting / On-Call](#incident-management--incident-response--it-alerting--on-call)
   - [IT Service Management](#it-service-management)
@@ -237,6 +238,9 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Docker Swarm](https://docs.docker.com/engine/swarm/)
 - [Apache Mesos](http://mesos.apache.org/) - with [Marathon](https://mesosphere.github.io/marathon/)
 - [Jokku](https://github.com/wes/jokku) - Runs apps from a Dockerfile, Compose file or image in Firecracker microVMs across a cluster of servers, with Dokku's git push workflow.
+
+### Release Tracking
+- [Specita](https://specita.com) - Release tracking for web, API, iOS and Android apps: links each release to its commits, CI deliveries, App Store Connect and Google Play state, and Sentry health.
 
 ## Continuous Monitoring
 - [AWS CloudWatch](https://aws.amazon.com/cloudwatch/)
