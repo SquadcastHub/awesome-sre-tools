@@ -388,6 +388,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [CallHeim](https://callheim.com/) - On-call and incident response: escalation policies, on-call schedules, alert deduplication and an incident timeline, with rule-based alert handling and published thresholds.
 - [groot](https://github.com/hrodrig/groot) - Read-only Kubernetes diagnostics CLI that collects pod logs, events, and API context into one .tar.gz archive for incident response and RCA.
 - [Hyperping](https://hyperping.com) - On-call schedules, escalation policies and alerting via SMS, Slack, Microsoft Teams and webhooks, with status page incident updates.
+- [Incident Timeline Builder](https://agensi.io/skills/incident-timeline-builder) - Agent skill (paid, $5 one-time) that merges incident logs from many files and time zones into one UTC timeline where each row cites its file:line, computes time to detect, acknowledge, mitigate and resolve, and drafts a blameless postmortem. Python standard library; the scripts make no network calls.
 
 ### IT Service Management
 - [FreshService](https://freshservice.com/)
