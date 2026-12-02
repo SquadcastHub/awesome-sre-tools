@@ -388,6 +388,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [CallHeim](https://callheim.com/) - On-call and incident response: escalation policies, on-call schedules, alert deduplication and an incident timeline, with rule-based alert handling and published thresholds.
 - [groot](https://github.com/hrodrig/groot) - Read-only Kubernetes diagnostics CLI that collects pod logs, events, and API context into one .tar.gz archive for incident response and RCA.
 - [Hyperping](https://hyperping.com) - On-call schedules, escalation policies and alerting via SMS, Slack, Microsoft Teams and webhooks, with status page incident updates.
+- [opsgenie-cutover-audit](https://github.com/OpenGateAdmin/opsgenie-cutover-audit) - Read-only CLI that audits an Opsgenie account before migration and lists configuration that will not auto-sync to Jira Service Management or is already broken.
 
 ### IT Service Management
 - [FreshService](https://freshservice.com/)
