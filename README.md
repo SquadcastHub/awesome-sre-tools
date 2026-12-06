@@ -237,6 +237,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Docker Swarm](https://docs.docker.com/engine/swarm/)
 - [Apache Mesos](http://mesos.apache.org/) - with [Marathon](https://mesosphere.github.io/marathon/)
 - [Jokku](https://github.com/wes/jokku) - Runs apps from a Dockerfile, Compose file or image in Firecracker microVMs across a cluster of servers, with Dokku's git push workflow.
+- [VorPilot](https://github.com/vortilis/vorpilot) - Kubernetes client for cluster operations from the keyboard: suspend and resume of workloads and namespaces, bulk actions, Helm releases. Desktop app for macOS, Windows and Linux; the server edition serves the same UI from a management cluster behind OIDC single sign-on.
 
 ## Continuous Monitoring
 - [AWS CloudWatch](https://aws.amazon.com/cloudwatch/)
