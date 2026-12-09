@@ -117,6 +117,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Retry Jitter Lab](https://github.com/KRISHNAMMurarka/retry-jitter-lab) - Experimental Python simulator for comparing retry backoff and jitter policies during a modeled outage and recovery.
 - [Keploy](https://keploy.io/)
 - [check-proxy-tax](https://github.com/600me/check-proxy-tax) - Zero-dependency Python CLI that measures usable-response rate, the 403 retry tax and effective cost per 1,000 usable requests behind proxies and anti-bot walls.
+- [FORED.ID Instant Security & API Audit](https://fored.id/audit) - Free 10-second live TLS, security headers, TTFB & SEO scanner with full 17-point automated reports and 242+ programmatic DevSecOps/SRE audit APIs via [x402.fored.id](https://x402.fored.id/).
 
 ## Continuous Integration
 ### Build
