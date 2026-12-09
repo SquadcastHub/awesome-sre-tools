@@ -451,6 +451,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Chronicle](https://github.com/shlokkokk/Chronicle) - AI-native incident response and operational memory platform featuring alert deduplication, multi-source ingestion, host telemetry, semantic runbook and historical incident retrieval, SLA automation, and AI-assisted root cause analysis.
 - [agent-chain-doctor](https://github.com/elfovo/agent-chain-doctor) (open source) - Read-only shell script, with a stdio MCP server, that checks the launchd, cron or systemd setup and trace files of a scheduled AI agent run (e.g. nightly `claude -p`) against 30 known ways of stopping silently, each answered exposed, guarded or undecidable with its evidence.
 - [Orbi](https://orbi.build/?ref=dir-awesome-sre-tools) ([GitHub](https://github.com/orbi-build/orbi), open source, AGPL-3.0) - Self-hostable agent that works from GitHub Issues: code changes, deployment and debugging tasks are run from a labeled Issue, with commands and output kept in the Issue; code changes go through tests, a separate AI review and a CI gate before merge.
+- [Cloud Egress & R2 2027 FinOps Guard](https://empire.fastmesh.dev/egress) ([GitHub](https://github.com/pjrpjr/cloud-egress-finops-guard), open source, MIT) - Exact-Fraction AWS/GCP egress and Cloudflare R2 2027 (+23.3% storage update) Infracost/Terraform CI guard, RFC-3161 cloud outage SLA witness, and keyless Streamable-HTTP MCP server (`https://empire.fastmesh.dev/mcp`).
 
 ## Related Lists
 
