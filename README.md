@@ -210,6 +210,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Kratix](https://www.kratix.io/)
 - [Terrateam](https://github.com/terrateamio/terrateam)
 - [Farmer](https://compositionalit.github.io/farmer/)
+- [OptimizeMyCosts](https://github.com/kaanthealien/optimizemycosts) - Offline, local-first AWS cost estimation for Terraform and Terragrunt with PR cost diffs and no AWS credentials required.
 
 ### Container
 - [Docker](https://www.docker.com/)
