@@ -117,6 +117,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Retry Jitter Lab](https://github.com/KRISHNAMMurarka/retry-jitter-lab) - Experimental Python simulator for comparing retry backoff and jitter policies during a modeled outage and recovery.
 - [Keploy](https://keploy.io/)
 - [check-proxy-tax](https://github.com/600me/check-proxy-tax) - Zero-dependency Python CLI that measures usable-response rate, the 403 retry tax and effective cost per 1,000 usable requests behind proxies and anti-bot walls.
+- [incident2chaos](https://github.com/yogeshramaswamy608/incident2chaos) - Generates experiments for Chaos Mesh or LitmusChaos and scenarios for Krkn from coded postmortems.
 
 ## Continuous Integration
 ### Build
