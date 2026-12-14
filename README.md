@@ -210,6 +210,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Kratix](https://www.kratix.io/)
 - [Terrateam](https://github.com/terrateamio/terrateam)
 - [Farmer](https://compositionalit.github.io/farmer/)
+- [EOLkits](https://eolkits.com/)
 
 ### Container
 - [Docker](https://www.docker.com/)
