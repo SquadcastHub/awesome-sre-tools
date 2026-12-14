@@ -88,6 +88,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Eclipse Che](https://www.eclipse.org/che/)
 - [Bluefish](https://bluefish.openoffice.nl/index.html)
 - [LibreDB Studio](https://github.com/libredb/libredb-studio)
+- [Textida](https://textida.nks-hub.cz/en/)
 
 ## Continuous Testing
 - [Selenium](https://www.seleniumhq.org/)
