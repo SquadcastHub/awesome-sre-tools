@@ -92,7 +92,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 ## Continuous Testing
 - [Selenium](https://www.seleniumhq.org/)
 - [JUnit](https://junit.org/)
-- [TestNG](https://testng.org/doc/index.html)
+- [TestNG](https://testng.org/documentation.html)
 - [NUnit](https://nunit.org/)
 - [TestSigma](https://testsigma.com/)
 - [Unified Functional Testing (UFT)](https://www.microfocus.com/en-us/products/unified-functional-automated-testing/overview)
