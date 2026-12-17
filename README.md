@@ -456,6 +456,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 
 - [Awesome Performance Engineering](https://github.com/be-next/awesome-performance-engineering) - Observability and performance testing tools and resources for performance engineering.
 - [Wyrcan Engineering Roadmap](https://github.com/Wyrcan-io/roadmap) - Text-first 12-stage curriculum covering systems, Linux, SRE observability, failure testing, and incident postmortems.
+- [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) - Command-line, Git, API client, database, container, tunnel and debugging tools that work across languages.
 
 ## Stargazers over time
 
