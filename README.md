@@ -190,6 +190,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Google Cloud Build](https://cloud.google.com/build)
 - [Qovery](https://www.qovery.com/) - Enterprise Kubernetes management platform for deploying applications, databases, Helm charts, and Terraform modules on AWS, GCP, Azure, and Scaleway.
 - [kzero](https://github.com/hrodrig/kzero) - Declarative Kubernetes down/up/reset CLI for bastion maintenance playbooks (scale, Helm, PVC, jobs) with dry-run and notify.
+- [kanister-backup-restore](https://github.com/justrunme/kanister-backup-restore) - Recovery Contract for Kubernetes built on Kanister that verifies restore execution and emits auditable recovery evidence.
 
 ### Infrastructure orchestration
 - [Vagrant](https://www.vagrantup.com/)
