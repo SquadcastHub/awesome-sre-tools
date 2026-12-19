@@ -344,6 +344,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Expiry Watch](https://boringutils.com/expiry-watch) - Free daily TLS certificate and domain-expiry checks for up to 10 domains, with confirmed email alerts.
 - [Ping Now](https://pingnow.net) - Hosted uptime monitoring for website and API URLs, with 5-minute checks, a 10-second recheck before down alerts, email and Slack alerts, and import from UptimeRobot. Paid plans from $5/month.
 - [Renew Roster](https://renewroster.com) - SSL & Domain expiry Monitoring for agencies with multiple alerting options (Slack, Discord, Email, Teams)
+- [IsDownNow](https://isdownnow.com/) - Real-time service status checker and outage radar monitoring 3,216+ online services, APIs, cloud providers, and SaaS platforms with multi-region checks, severity scores, official status page links, and public llms.txt feeds.
 
 ## Incident Management / Incident Response / IT Alerting / On-Call
 - [Squadcast](https://www.squadcast.com)
