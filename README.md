@@ -451,6 +451,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Chronicle](https://github.com/shlokkokk/Chronicle) - AI-native incident response and operational memory platform featuring alert deduplication, multi-source ingestion, host telemetry, semantic runbook and historical incident retrieval, SLA automation, and AI-assisted root cause analysis.
 - [agent-chain-doctor](https://github.com/elfovo/agent-chain-doctor) (open source) - Read-only shell script, with a stdio MCP server, that checks the launchd, cron or systemd setup and trace files of a scheduled AI agent run (e.g. nightly `claude -p`) against 30 known ways of stopping silently, each answered exposed, guarded or undecidable with its evidence.
 - [Orbi](https://orbi.build/?ref=dir-awesome-sre-tools) ([GitHub](https://github.com/orbi-build/orbi), open source, AGPL-3.0) - Self-hostable agent that works from GitHub Issues: code changes, deployment and debugging tasks are run from a labeled Issue, with commands and output kept in the Issue; code changes go through tests, a separate AI review and a CI gate before merge.
+- [Momentum AI](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for site watch and read-only AI DBA health checks (lab-tested on PostgreSQL, SQL Server, Oracle, MySQL, MariaDB, and MongoDB) with human approval gates, plus seven free no-login browser tools including an AWS RDS Extended Support calculator and database end-of-support tracker ([tools](https://agents.needmomentum.com/ai-managed-agents/tools)).
 
 ## Related Lists
 
