@@ -210,6 +210,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Kratix](https://www.kratix.io/)
 - [Terrateam](https://github.com/terrateamio/terrateam)
 - [Farmer](https://compositionalit.github.io/farmer/)
+- [oxid](https://github.com/ops0-ai/oxid) - Terraform and OpenTofu engine with per-resource state and locks.
 
 ### Container
 - [Docker](https://www.docker.com/)
