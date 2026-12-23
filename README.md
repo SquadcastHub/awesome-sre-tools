@@ -57,6 +57,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Azure Boards](https://azure.microsoft.com/en-us/products/devops/boards/)
 - [GitHub Projects](https://github.com/features/project-management)
 - [GitLab Boards](https://docs.gitlab.com/ee/user/project/issue_board.html)
+- [ProjectManagementSoftware.ai](https://projectmanagementsoftware.ai/)
 - [Bitbucket Issues](https://bitbucket.org/product/features/issues)
 - [Linear](https://linear.app/)
 
