@@ -388,6 +388,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [CallHeim](https://callheim.com/) - On-call and incident response: escalation policies, on-call schedules, alert deduplication and an incident timeline, with rule-based alert handling and published thresholds.
 - [groot](https://github.com/hrodrig/groot) - Read-only Kubernetes diagnostics CLI that collects pod logs, events, and API context into one .tar.gz archive for incident response and RCA.
 - [Hyperping](https://hyperping.com) - On-call schedules, escalation policies and alerting via SMS, Slack, Microsoft Teams and webhooks, with status page incident updates.
+* [Hermes](https://github.com/StyxWorks/hermes) - Go notification library for sending alerts across Discord, Slack, Telegram, Matrix, email, Web Push, ntfy, Gotify, Pushover, Apprise, and generic webhooks through one interface, with SSRF-checked outbound HTTP delivery and retries. MIT.
 
 ### IT Service Management
 - [FreshService](https://freshservice.com/)
