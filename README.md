@@ -118,6 +118,8 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [Keploy](https://keploy.io/)
 - [check-proxy-tax](https://github.com/600me/check-proxy-tax) - Zero-dependency Python CLI that measures usable-response rate, the 403 retry tax and effective cost per 1,000 usable requests behind proxies and anti-bot walls.
 
+- [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Agentic AI Testing platform for deterministic offline CI checks on recorded agent traces (no API keys or LLM judge).
+
 ## Continuous Integration
 ### Build
 - [Ninja](https://ninja-build.org/)
