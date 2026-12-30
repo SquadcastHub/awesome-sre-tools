@@ -244,6 +244,7 @@ A curated list of Site Reliability and Production Engineering tools - Maintained
 - [DebugBear](https://www.debugbear.com/)
 - [net-benchmark](https://github.com/net-benchmark/net-benchmark) - DNS/HTTP/SSL benchmarking with CSV, Excel, PDF, and JSON exports.
 - [Prometheus](https://prometheus.io/)
+- [OpsHubs SLO Error Budget Calculator](https://opshubs.space/tools/slo-error-budget-calculator/) - Free browser-based calculator for SLO error budgets, multi-window Prometheus burn-rate alerting rules, and composite SLA availability math.
 - [StackDriver](https://cloud.google.com/stackdriver/)
 - [Sensu](https://sensu.io/)
 - [Sentry](https://sentry.io/welcome/)
